@@ -1,0 +1,143 @@
+$header-bg: #000000;
+$header-height: 80px;
+$header-max-width: 1440px;
+$text-white: #ffffff;
+
+.header {
+  width: 100%;
+  height: $header-height;
+  background-color: $header-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__container {
+    width: 100%;
+    max-width: $header-max-width;
+    padding: 0 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      padding: 0 20px;
+      justify-content: space-between;
+    }
+  }
+
+  &__nav {
+    display: flex;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 16px;
+
+    @media (max-width: 768px) {
+      .header__item:not(:first-child) {
+        display: none;
+      }
+    }
+  }
+
+    &__item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    &:nth-child(2) .header__link {
+      width: 105px;
+      justify-content: center;
+    }
+
+    &:nth-child(4) .header__link {
+      transform: translate(0px, 1px);
+    }
+
+    &:nth-child(5) .header__link {
+      transform: translate(1px, 1px);
+    }
+
+    @media (max-width: 768px) {
+      &:nth-child(4) .header__link,
+      &:nth-child(5) .header__link {
+        transform: none;
+      }
+    }
+
+    &:not(:first-child)::before {
+      content: "";
+      display: block;
+      width: 8px;
+      height: 8px;
+      background-color: $text-white;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+  }
+
+
+    &__link {
+    font-family: 'Clash Display', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1;
+    color: $text-white;
+    text-decoration: none;
+    text-transform: capitalize;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: opacity 0.3s ease;
+    transform: translate(-1px, 1px);
+
+    @media (max-width: 768px) {
+      transform: none;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+
+    &--active {
+      font-weight: 700;
+    }
+  }
+
+
+  &__icon {
+    width: 24px;
+    height: 25px;
+    margin: 0 4px;
+    object-fit: contain;
+    display: block;
+  }
+
+  &__burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 32px;
+    height: 20px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+
+    @media (max-width: 768px) {
+      display: flex;
+    }
+  }
+
+  &__burger-line {
+    width: 100%;
+    height: 3px;
+    background-color: $text-white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+}

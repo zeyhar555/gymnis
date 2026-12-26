@@ -1,0 +1,75 @@
+$about-max-width: 1440px;
+
+.about {
+  width: 100%;
+  background-color: #000000;
+  padding-top: 100px;
+  padding-bottom: 300px;
+  display: flex;
+  justify-content: center;
+
+  &__container {
+    width: 100%;
+    max-width: $about-max-width;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  &__card {
+    position: relative;
+    width: 100%;
+    max-width: 925px;
+    height: 618.37px;
+    background-image: url('../images/pages/aboutUs-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+  }
+
+  &__content {
+    width: 100%;
+    padding: 48px;
+    box-sizing: border-box;
+    background: linear-gradient(180deg, rgba(1, 1, 1, 0) 0%, #010101 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11.5px;
+    text-align: left;
+  }
+
+  &__title {
+    margin: 0;
+    font-family: 'Clash Display', sans-serif;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    background: linear-gradient(90deg, #6DDCFF 0%, #7F60F9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+    &__text {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 148%;
+    letter-spacing: 0.01px;
+    color: #f4f4f4;
+  }
+
+  &__text-highlight {
+    color: white;
+    font-weight: 700;
+    font-style: italic;
+  }
+
+}
