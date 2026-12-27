@@ -143,10 +143,12 @@
 .hero__blur--left {
   left: 0;
   top: 250px;
+  opacity: 0.5;
 }
 .hero__blur--right {
   right: 0;
   top: 250px;
+  opacity: 0.5;
 }
 .hero__container {
   position: relative;
